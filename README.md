@@ -69,9 +69,9 @@ C# WPF 기반으로 산업용 도면 분석 결과를 사용자가 확인하고 
 개발 과정에서 마주한 문제 해결, 프로젝트 회고, 협업 자동화 경험을 기록합니다.
 
 <!-- BLOG-POST-LIST:START -->
+- [2025년 3회차 정보처리기사 실기 합격 후기｜싸피 병행&amp;middot;기출 5개년만 파서 진짜 턱걸이로 붙은 썰](https://premiereneige.tistory.com/31)
 - [P2U 프로젝트 회고   결과보다 더 크게 남은 구조와 배움](https://premiereneige.tistory.com/30)
 - [트러블슈팅 기록? 까먹기 전에 자동으로 줍줍하게 만들기](https://premiereneige.tistory.com/29)
-- [n8n + Gemini API로 GitLab MR 자동 리뷰봇 만들기: 503 high demand 에러를 시간대별 분기로 우회한 기록](https://premiereneige.tistory.com/27)
 <!-- BLOG-POST-LIST:END -->
 
 [전체 글 보러가기](https://premiereneige.tistory.com/)

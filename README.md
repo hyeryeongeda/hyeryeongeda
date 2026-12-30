@@ -69,9 +69,9 @@ C# WPF 기반으로 산업용 도면 분석 결과를 사용자가 확인하고 
 개발 과정에서 마주한 문제 해결, 프로젝트 회고, 협업 자동화 경험을 기록합니다.
 
 <!-- BLOG-POST-LIST:START -->
+- [SSAFY 수료하자마자 바로 취업한 현실 후기 프로젝트가 면접에서 통했던 이유](https://premiereneige.tistory.com/34)
 - [SSAFY 부울경캠퍼스 1학기 2학기 수료 후기 평가 기준부터 2학기 프로젝트 팀빌딩 팁까지 총정리](https://premiereneige.tistory.com/33)
 - [SSAFY 14기 합격 면접 현실 후기 시험 난이도부터 중요하게 느낀 준비 포인트까지](https://premiereneige.tistory.com/32)
-- [2025년 3회차 정보처리기사 실기 합격 후기｜싸피 병행&amp;middot;기출 5개년만 파서 진짜 턱걸이로 붙은 썰](https://premiereneige.tistory.com/31)
 <!-- BLOG-POST-LIST:END -->
 
 [전체 글 보러가기](https://premiereneige.tistory.com/)
